@@ -22,6 +22,7 @@
 
 | 日期 | LLM安全 | 大模型 | 其他 | 今日关键词 |
 |------|---------|--------|------|------------|
+| [2026-12-17](papers/2026-12-17/index.md) | [11篇](papers/2026-12-17/01-security-llm/part-01.md) | [264篇](papers/2026-12-17/02-llm-research/part-01.md) | [288篇](papers/2026-12-17/04-other-research/part-01.md) | 安全：越狱、防护栏、后门与投毒；大模型：Agent、多模态、推理、模型评测、微调 |
 | [2026-12-16](papers/2026-12-16/index.md) | [17篇](papers/2026-12-16/01-security-llm/part-01.md) | [486篇](papers/2026-12-16/02-llm-research/part-01.md) | [595篇](papers/2026-12-16/04-other-research/part-01.md) | 安全：提示注入、越狱、水印；大模型：Agent、多模态、推理、模型评测、强化学习 |
 | [2026-12-15](papers/2026-12-15/index.md) | [6篇](papers/2026-12-15/01-security-llm/part-01.md) | [207篇](papers/2026-12-15/02-llm-research/part-01.md) | [286篇](papers/2026-12-15/04-other-research/part-01.md) | 安全：提示注入、红队评测、越狱；大模型：Agent、多模态、推理、模型评测、微调 |
 | [2026-12-14](papers/2026-12-14/index.md) | [4篇](papers/2026-12-14/01-security-llm/part-01.md) | [242篇](papers/2026-12-14/02-llm-research/part-01.md) | [262篇](papers/2026-12-14/04-other-research/part-01.md) | 安全：提示注入、后门与投毒、漏洞发现；大模型：Agent、多模态、模型评测、推理、微调 |
